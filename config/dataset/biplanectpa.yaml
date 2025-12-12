@@ -1,0 +1,4 @@
+name: BIPLANE_CTPA
+root_dir: "/mnt/sda/wenjie/X-ray2CTPA/datasets/ctpa_biplane/"
+image_channels: 1
+augmentation: True
